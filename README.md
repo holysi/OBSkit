@@ -1,3 +1,5 @@
+[English](README.en.md) | 繁體中文
+
 # OBS 直播動態彈幕與機器人暖場系統 (GAS 高併發版)
 
 專為 OBS Studio 設計的輕量級即時互動彈幕工具，結合 **Google Sheet + Google Apps Script (GAS)** 雲端控場與 `CacheService` 記憶體佇列，單一免費 Google 帳號即可承載 **100 人同時在線發送彈幕**，且內建與真人彈幕完全一致的**機器人自動暖場字幕排程**。
@@ -50,3 +52,9 @@
    - 勾選「本機檔案」選擇 `obs.html`（或填入代管後的網址），寬度設為 `1920`、高度設為 `1080`，即可疊加在遊戲或攝影機畫面上方。
 3. **觀眾輸入網頁 (`index.html` + `config.js`)**：
    - 上傳至 GitHub Pages、Cloudflare Pages 或 Vercel 等免費靜態空間，產生網址或 QR Code 讓 100 位觀眾同時掃碼發送彈幕！
+
+---
+
+## 📄 授權條款
+
+本專案採用 [MIT License](LICENSE) 授權。
